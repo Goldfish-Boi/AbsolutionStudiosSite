@@ -1,0 +1,10 @@
+.box {
+  padding: 20px;
+  border: 5px solid black;
+  margin: 15px;
+  background: linear-gradient(0deg, #4e4e4e, #636363);
+  text-align: center;
+  border-radius: 150px;
+  corner-shape: squircle;
+  aspect-ratio: 2.54444444444;
+}
